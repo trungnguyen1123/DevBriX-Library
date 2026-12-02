@@ -1,0 +1,291 @@
+(footprint "Infineon_PG-TFLGA-13-4_5x5mm_P0.65mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2 4.5ns 4A 4V 6.5ns 8A Half-Bridge MOSFET Undervoltage Protection TFLGA-13 Gate Drivers ROHS")
+	(tags "2EDF7275K C2677063 Infineon Technologies LGA-13_L5.0-W5.0-P0.65-TL")
+	(property "Reference" "REF**"
+		(at 0 -3.53998 0)
+		(layer "F.SilkS")
+		(uuid "5f8e8627-ef17-435f-9ce1-f8a657abc399")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Infineon_PG-TFLGA-13-4_5x5mm_P0.65mm"
+		(at 0 3.54003 0)
+		(layer "F.Fab")
+		(uuid "1d0f0458-9ad7-47dc-9025-f76ddd806a10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9376c44b-8c57-4985-ba97-170a1be867ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "321e678a-8b12-4339-831f-3d2bcf245b2f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.6 -2.6)
+		(end 2.6 -2.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "62c7a9d9-ddab-4781-a2a0-63cc944f485a")
+	)
+	(fp_line
+		(start -2.6 -2.3)
+		(end -2.6 -2.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "48e7cc77-78c4-44eb-b939-c72b44dcd334")
+	)
+	(fp_line
+		(start -2.6 2.6)
+		(end -2.6 2.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f9a506cb-d3f4-472e-9420-eef9998ed99c")
+	)
+	(fp_line
+		(start 2.6 -2.6)
+		(end 2.6 -2.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0d11ffa9-e655-4290-8519-3651bed1851c")
+	)
+	(fp_line
+		(start 2.6 2.3)
+		(end 2.6 2.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "21b7adb8-5a06-4793-8731-503ef609a4d0")
+	)
+	(fp_line
+		(start 2.6 2.6)
+		(end -2.6 2.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1f93d176-1915-43bb-bbf6-e8e8f187b446")
+	)
+	(fp_rect
+		(start -2.75 -2.75)
+		(end 2.75 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "57abe7b3-0076-4149-b539-448ca89670ec")
+	)
+	(fp_line
+		(start -2.5 -2)
+		(end -2 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "714f6bd6-686b-4da7-936a-a07d0d9caf6e")
+	)
+	(fp_line
+		(start -2.5 2.5)
+		(end -2.5 -2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "934f4d0d-bdd8-4585-86d3-616890602faf")
+	)
+	(fp_line
+		(start -2 -2.5)
+		(end 2.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0e256439-0474-4809-9e32-866a891ca197")
+	)
+	(fp_line
+		(start 2.5 -2.5)
+		(end 2.5 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a9fc3834-d3a0-4b1d-9cb8-5423adecdcdf")
+	)
+	(fp_line
+		(start 2.5 2.5)
+		(end -2.5 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c0b4ec70-d048-4641-99bc-9c0def229854")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8962bee3-7aa8-4c90-9e68-a02d768bc73d")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.05 -1.95)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "14a650b8-fc92-495d-ba10-62b7c2c37f39")
+	)
+	(pad "2" smd rect
+		(at -2.05 -1.3)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "5233a24c-2a02-40e4-83f9-366b7805b6c2")
+	)
+	(pad "3" smd rect
+		(at -2.05 -0.65)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "0642de46-0723-4a35-81cd-de9c5d1c646b")
+	)
+	(pad "4" smd rect
+		(at -2.05 0)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "cc7b0280-9fb8-40de-9e6c-75e025f92ee7")
+	)
+	(pad "5" smd rect
+		(at -2.05 0.65)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "ac837cbc-3409-4f4d-8d68-86dc724f072c")
+	)
+	(pad "6" smd rect
+		(at -2.05 1.3)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "bd9cc3f1-e5d1-4381-8b45-7e6c39716808")
+	)
+	(pad "7" smd rect
+		(at -2.05 1.95)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "eadfdb3c-cf4f-4312-91a2-d42a0af99c1e")
+	)
+	(pad "8" smd rect
+		(at 2.05 1.95)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "df82567e-f982-4a41-91fc-4a19fbcfa08e")
+	)
+	(pad "9" smd rect
+		(at 2.05 1.3)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "0e4197cc-aeb3-45f2-808e-879e77a61d00")
+	)
+	(pad "10" smd rect
+		(at 2.05 0.65)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "69ff536b-82df-4acd-a9fd-d4b122d88d1e")
+	)
+	(pad "11" smd rect
+		(at 2.05 -0.65)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "51d73ddb-df89-4ad6-80ba-f403cef27e91")
+	)
+	(pad "12" smd rect
+		(at 2.05 -1.3)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "cc6631d0-53a9-417e-bcf1-a54924a541cb")
+	)
+	(pad "13" smd rect
+		(at 2.05 -1.95)
+		(size 0.75 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+		(uuid "0414ed97-eb73-417f-aad6-7729cbdb0960")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_CUSTOM_LIBRARY_3D_DIR}/Infineon_PG-TFLGA-13-4_5x5mm_P0.65mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
