@@ -1,0 +1,8 @@
+{
+"description": "",
+"keywords": "ToF sensor",
+"fields": {
+"AVDD": "3.3V",
+"IOVDD": "3.3V"
+}
+}

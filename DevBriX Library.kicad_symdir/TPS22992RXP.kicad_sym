@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "TPS62A06DRLR"
+	(symbol "TPS22992RXP"
 		(pin_names
 			(offset 1.016)
 		)
@@ -12,28 +12,26 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 7.08 0)
+			(at 0 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "TPS62A06DRLR"
-			(at 0 -7.08 0)
+		(property "Value" "TPS22992RXP"
+			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+		(property "Footprint" "DevBriX Library:Texas_RXP0008A_WQFN-HR-8_1.25x1.5mm_P0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44,7 +42,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403211715_Texas-Instruments-TPS62A06DRLR_C22365365.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22992.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55,7 +53,7 @@
 				)
 			)
 		)
-		(property "Description" "-40℃~+125℃@(TJ) 1 2.2MHz 2.5V~5.5V 26uA 600mV~5.5V 6A Adjustable Buck Buck Built-in Yes SOT-5X3-6 DC-DC Converters ROHS"
+		(property "Description" "5-V, 8.7-mΩ, 6-A Load Switch With Adjustable Rise Time"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66,7 +64,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22365365"
+		(property "LCSC" "C3229355"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88,7 +86,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS62A06DRLR"
+		(property "MPN" "TPS22992RXPR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99,7 +97,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "C22365365 SOT-563-6_L1.6-W1.2-P0.50-LS1.6-TL TPS62A06DRLR Texas Instruments"
+		(property "ki_keywords" "C3229355 TPS22992RXPR Texas Instruments WQFN-HR-8_L1.5-W1.3-P0.50-TL_RXP0008A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -110,42 +108,11 @@
 				)
 			)
 		)
-		(symbol "TPS62A06DRLR_0_1"
-			(rectangle
-				(start -5.08 3.81)
-				(end 5.08 -6.35)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "TPS62A06DRLR_1_1"
+		(symbol "TPS22992RXP_0_1"
 			(pin power_in line
-				(at 0 -8.89 90)
+				(at -11.43 7.62 0)
 				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_out line
-				(at 7.62 1.27 180)
-				(length 2.54)
-				(name "SW"
+				(name "VIN"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -160,10 +127,10 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -7.62 1.27 0)
+			(pin open_collector line
+				(at -11.43 -3.81 0)
 				(length 2.54)
-				(name "VIN"
+				(name "PG"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -178,10 +145,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at -7.62 -1.27 0)
+			(pin power_in line
+				(at 0 -12.7 90)
 				(length 2.54)
-				(name "EN"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -196,10 +163,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at 7.62 -1.27 180)
+			(pin passive line
+				(at 11.43 -3.81 180)
 				(length 2.54)
-				(name "FB"
+				(name "QOD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -214,10 +181,10 @@
 					)
 				)
 			)
-			(pin open_collector line
-				(at 7.62 -3.81 180)
+			(pin power_out line
+				(at 11.43 7.62 180)
 				(length 2.54)
-				(name "PG"
+				(name "VOUT"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -225,6 +192,73 @@
 					)
 				)
 				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 11.43 -6.35 180)
+				(length 2.54)
+				(name "CT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -11.43 -6.35 0)
+				(length 2.54)
+				(name "ON"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TPS22992RXP_1_1"
+			(rectangle
+				(start -8.89 10.16)
+				(end 8.89 -10.16)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -11.43 5.08 0)
+				(length 2.54)
+				(name "VBIAS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
