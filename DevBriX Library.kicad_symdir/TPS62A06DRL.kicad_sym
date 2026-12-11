@@ -21,8 +21,13 @@
 				)
 			)
 		)
+<<<<<<< Updated upstream:DevBriX Library.kicad_symdir/TPS62A06DRL.kicad_sym
 		(property "Value" "TPS62A06DRL"
 			(at 0 7.62 0)
+=======
+		(property "Value" "TPS62A06DRLR"
+			(at -8.636 -9.652 0)
+>>>>>>> Stashed changes:DevBriX Library.kicad_symdir/TPS62A06DRLR.kicad_sym
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
